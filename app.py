@@ -13,7 +13,7 @@ from agent_forge.validator import errors, validate, ALLOWED_TOOLS, PY_TOOLS
 
 st.set_page_config(page_title="agent-forge", page_icon="🛠️", layout="wide")
 st.title("CREACIONES PYBOT")
-st.title("🛠️ Agent-Python : un Agente que crea Agentes Pythons")
+st.title("🛠️ Agente-Python : un Agente que crea Agentes Pythons")
 st.caption("Diseña, valida, prueba y corrige un agente. Usted lo revisa y decide si lo descarga. "
            "Nada se guarda en el servidor.")
 
